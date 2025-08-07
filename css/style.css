@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style: none;
+}
+
+header {
+    background-color: black;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.menus {
+    display: flex;
+    gap: 30px;
+}
+
+#hero {
+    background-image: url("../images/0880cafc2480d60ee9fe79ad53cc6fc87b975180\ \(2\).png");
+    padding-top: 80px;
+    padding-bottom: 236px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-title {
+    font-size: 110px;
+    color: white;
+}
+
+.hero-desc {
+    font-size: 18px;
+    color: white;
+}
+
+.btn {
+    width: 188px;
+    height: 52px;
+    border-radius: 10px;
+    background-color: rgb(235, 205, 106);
+    color: white;
+    margin-top: 40px;
+}
+
+#velo {
+    background-image: url("../images/velik.jpg");
+    height: 533px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.shox {
+    width: 500px;
+    border-radius: 10px;
+}
+
+.veliklar {
+    display: flex;
+    justify-content: space-between;
+}
+
+#veliklar {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.veliklar img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px grey;
+}
+
+.getr {
+    padding: 20px;
+    font-size: 40px;
+}
+
+#velikl {
+    background-image: url("../images/xarita.png");
+    height: 533px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.bero {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bero img {
+    width: 200px;
+
+    height: 100px;
+    padding: 25px;
+}
+
+.nrevb {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nrevb p {
+    margin: 10px;
+    padding-top: 140px;
+}
+
+.nrevb img {
+    width: 620px;
+    height: 481px;
+
+    padding-bottom: 30px;
+    padding-top: 50px;
+}
+
+.bhjjh {
+    font-size: 40px;
+    font-family: sans-serif;
+
+}
+
+#relo {
+    background-image: url("../images/brat.png");
+    height: 533px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.nobbb {
+    display: flex;
+    justify-content: space-between;
+}
+
+#her {
+    padding-top: 128px;
+    padding-bottom: 192px;
+}
+
+.nobbb img {
+    width: 400px;
+}
+
+.nobbb p {
+    color: aqua;
+}
+
+.btnh {
+    width: 188px;
+    height: 52px;
+    border-radius: 10px;
+    background-color: rgb(235, 205, 106);
+    color: white;
+    margin-top: 40px;
+}
